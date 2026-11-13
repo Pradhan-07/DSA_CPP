@@ -1,48 +1,66 @@
-🚀 Data Structures and Algorithms in C++
+# 🚀 Data Structures and Algorithms in C++
 
-Welcome to my DSA_CPP repository! 👋
+My hands-on practice repo for learning Data Structures and Algorithms in C++ — 69 programs across arrays, patterns, sorting, recursion, OOP and linked lists, written as I strengthen my programming fundamentals and prepare for technical interviews.
 
-This repository documents my journey of learning and practicing Data Structures and Algorithms (DSA) using C++. It contains implementations, coding practice, and problem-solving approaches as I strengthen my programming fundamentals and prepare for technical interviews.
+## 🎯 What I'm Practising
 
-🎯 Objectives
+- Writing clean, readable C++ and thinking in terms of time complexity.
+- Building problem-solving skills one topic at a time, from basics to advanced sorting.
+- Implementing data structures from scratch (custom vector class, linked list class) instead of only using library containers.
 
-- Build strong problem-solving and logical thinking skills.
-- Understand fundamental and advanced DSA concepts.
-- Practice writing clean, readable, and efficient C++ code.
-- Improve algorithmic thinking and time complexity analysis.
-- Prepare for coding interviews and placement opportunities.
+## 📚 What's Inside
 
-📚 Topics
+| Folder | Programs | Covers |
+| --- | ---: | --- |
+| `Arrays/` | 18 | Vectors, pointers, max/min & second max, reverse, search, merge two sorted arrays, wave array, segregate, sum, input, foreach loop, passing arrays/vectors to functions, missing element |
+| `Arrays2D/` | 9 | 2D array syntax, transpose, trace of a matrix, row with max/min sum, snake pattern, sum of elements, vector of vectors |
+| `Pattern_printing/` | 20 | Star, number and alphabet patterns — triangles, pyramids, diamond, rhombus, bridge, Floyd triangle, number spiral and more |
+| `Sorting/` | 4 | Insertion sort, selection sort, move zeros to end |
+| `Advance_sorting/` | 2 | Merge sort, merge two sorted arrays |
+| `OOPS/` | 8 | Classes & objects, access modifiers, `this` keyword, fraction class, custom vector class, object pointers |
+| `linked_lis/` | 5 | Node class, linked list class, insertion of two lists, rotate list, node pointer |
+| `recurssion/` | 3 | Fibonacci, GCD, a raised to power b |
 
-The repository is organized around the concepts I practice and implement.
+## 💻 Language & Tools
 
-- C++ Fundamentals — Basics, functions, pointers, and OOP.
-- Arrays & Strings — Array manipulation and string problems.
-- Searching & Sorting — Searching techniques and sorting algorithms.
-- Recursion — Recursive problem-solving techniques.
-- Linked Lists — Implementation and operations.
-- Stacks & Queues — Fundamental linear data structures.
-- Trees & Binary Search Trees — Tree traversal and operations.
-- Problem Solving — Coding challenges and algorithmic practice.
+- **Language:** C++
+- **Compiler:** g++
+- **Editor:** VS Code
 
-More topics will be added as I continue learning.
+## ▶️ How to Run
 
-💻 Language & Tools
+Each `.cpp` file is a standalone program. Compile and run any one of them:
 
-- Language: C++
-- Practice: DSA problems and coding challenges
-- Editor: VS Code
+```bash
+g++ Arrays/reversearray.cpp -o reversearray
+./reversearray
+```
 
-📈 My Learning Journey
+Replace the file path with any program in the repo — for example `Pattern_printing/Diamond.cpp` or `Sorting/insertionsort.cpp`.
 
-I continuously update this repository with new implementations and solutions as I learn new concepts and improve my problem-solving skills.
+## 📁 Project Structure
 
-Every problem is an opportunity to learn something new and write better code.
+```
+DSA_CPP/
+├── Arrays/            # 1D arrays, vectors & pointers
+├── Arrays2D/          # 2D arrays & matrices
+├── Pattern_printing/  # Star / number / alphabet patterns
+├── Sorting/            # Basic sorting algorithms
+├── Advance_sorting/   # Merge sort & merging sorted arrays
+├── OOPS/              # Classes, objects & OOP concepts
+├── linked_lis/        # Singly linked list
+└── recurssion/        # Recursion basics
+```
 
-🔗 Connect With Me
+## 📈 Learning Journey
 
-- GitHub: "Pradhan-07" (https://github.com/Pradhan-07)
-- LinkedIn: "Connect with me" (https://www.linkedin.com/in/karan-kumar-pradhan-510062396/)
+I keep adding programs here as I learn new concepts — this repo grows with my DSA practice.
+
+## 🔗 Connect With Me
+
+- GitHub: [Pradhan-07](https://github.com/Pradhan-07)
+- LinkedIn: [Karan Kumar Pradhan](https://www.linkedin.com/in/karan-kumar-pradhan-510062396/)
+- Portfolio: [pradhan.runs-on.dev](https://pradhan.runs-on.dev/)
 
 ---
 
